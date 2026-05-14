@@ -1,0 +1,60 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ── ML model weights (large binary files) ────────────────────────────────────
+backend/model/*.pt
+backend/model/*.pth
+backend/model/*.onnx
+# Keep classes.txt
+!backend/model/classes.txt
+
+# ── Bird images (user data, not source) ──────────────────────────────────────
+backend/na_birds/*/
+# Keep the folder structure (empty dirs)
+!backend/na_birds/.gitkeep
+
+# ── Generated silhouettes (reproducible via gen_silhouettes.py) ──────────────
+backend/silhouettes/
+
+# ── Classifier output dir ────────────────────────────────────────────────────
+backend/classified/
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Frontend build output ────────────────────────────────────────────────────
+frontend/dist/
+frontend/node_modules/
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ── pytest / coverage ─────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── rembg model cache ─────────────────────────────────────────────────────────
+# (downloaded automatically on first run of gen_silhouettes.py)
+u2net*.onnx

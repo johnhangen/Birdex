@@ -1,0 +1,4 @@
+opencv-python-headless
+requests
+# picamera2 is pre-installed on Raspberry Pi OS Bookworm
+# if missing: sudo apt install python3-picamera2
